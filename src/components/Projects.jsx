@@ -9,15 +9,22 @@ import data3 from "../assets/projects/data3.png";
 
 const projects = [
   {
-    title: "Cafe Order Dashboard",
-    image: cafe,
-    description:
-      "A full-stack MERN application for managing cafe orders with authentication, dashboard, order management and responsive UI.",
-    tech: ["React", "Node.js", "Express", "MongoDB", "JWT", "Tailwind CSS"],
-    github: "#",
-    live: "#",
-    status: "Completed",
-  },
+  title: "Cafe Order Dashboard",
+  image: cafe,
+  description:
+    "A full-stack Cafe Order Dashboard built using React, Node.js, Express.js, MongoDB, JWT Authentication and Tailwind CSS. It allows secure login, order management, responsive dashboard, and an intuitive user interface for efficient cafe operations.",
+  tech: [
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "JWT",
+    "Tailwind CSS",
+  ],
+  github: "https://github.com/suryanshkumar07/cafe-order-dashboard",
+  live: "https://cafe-order-dashboard-sk07-9rdohrww9-suryanshkumar07s-projects.vercel.app/",
+  status: "Completed",
+},
   {
     title: "Employee Management System",
     image: mern1,
