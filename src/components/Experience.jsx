@@ -2,7 +2,7 @@ import { FaBriefcase, FaCalendarAlt, FaCode } from "react-icons/fa";
 
 const experiences = [
   {
-    company: "Intern Nexus TechHub",
+    company: "Intern Nexus TechHub Patna",
     role: "MERN Stack Developer Intern",
     duration: "45 Days",
     technologies: "React.js • Node.js • Express.js • MongoDB • Tailwind CSS",
